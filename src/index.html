@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>freenapse: Razer mouse settings without Synapse</title>
-<meta name="description" content="freenapse configures a Razer mouse on Windows without Razer Synapse: DPI, polling rate, buttons and macros written to the mouse’s onboard memory. Verified on the Viper V3 Pro, Viper V3 Pro SE, Basilisk V2, Basilisk V3, Basilisk V3 Pro and Pro Click V2 Vertical, more Razer mice one probe at a time. One 1 MB file, open source.">
+<meta name="description" content="freenapse configures a Razer mouse on Windows without Razer Synapse: DPI, polling rate, buttons and macros written to the mouse’s onboard memory. Verified on the Viper V3 Pro, Viper V3 Pro SE, Viper V2 Pro, Basilisk V2, Basilisk V3, Basilisk V3 Pro and Pro Click V2 Vertical, more Razer mice one probe at a time. One 1 MB file, open source.">
 <link rel="canonical" href="https://freenapse.app/">
 <meta name="theme-color" content="#111112">
 <meta name="color-scheme" content="dark">
@@ -39,7 +39,7 @@
       "@id": "https://freenapse.app/#app",
       "name": "freenapse",
       "url": "https://freenapse.app/",
-      "description": "Configure a Razer mouse from Windows without Razer Synapse: DPI stages, polling rate, button assignment, macros, sensor and power settings written to the mouse’s onboard memory. Verified on the Viper V3 Pro, the Viper V3 Pro SE, the Basilisk V2, the Basilisk V3, the Basilisk V3 Pro and the Pro Click V2 Vertical; other Razer mice open read-only until an owner tests them.",
+      "description": "Configure a Razer mouse from Windows without Razer Synapse: DPI stages, polling rate, button assignment, macros, sensor and power settings written to the mouse’s onboard memory. Verified on the Viper V3 Pro, the Viper V3 Pro SE, the Viper V2 Pro, the Basilisk V2, the Basilisk V3, the Basilisk V3 Pro and the Pro Click V2 Vertical; other Razer mice open read-only until an owner tests them.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Windows 10, Windows 11",
       "softwareVersion": "{{version}}",
@@ -82,7 +82,7 @@
     <div class="container hero__grid">
       <div class="hero__text">
         <h1 id="h-hero">Your Razer mouse, without Synapse</h1>
-        <p class="lead">One 1&nbsp;MB program writes DPI, polling rate and buttons into the mouse’s own memory. Verified on the Viper V3 Pro, the Viper V3 Pro SE, the Basilisk V2, the Basilisk V3, the Basilisk V3 Pro and the Pro Click V2 Vertical; <a href="#h-mice">other Razer mice</a> join one probe at a time.</p>
+        <p class="lead">One 1&nbsp;MB program writes DPI, polling rate and buttons into the mouse’s own memory. Verified on the Viper V3 Pro, the Viper V3 Pro SE, the Viper V2 Pro, the Basilisk V2, the Basilisk V3, the Basilisk V3 Pro and the Pro Click V2 Vertical; <a href="#h-mice">other Razer mice</a> join one probe at a time.</p>
         <div>
           <div class="actions">
             <a class="btn" href="{{download_url}}">Download freenapse {{version}}</a>
@@ -175,7 +175,8 @@
           <tr><th scope="row">DeathAdder V3 Pro, wireless</th><td data-col="Product id" class="num">0x00B7</td><td data-col="Polling">classic: 125, 500, 1000&nbsp;Hz</td><td data-col="DPI up to" class="num">35000</td><td data-col="Status">Read-only, waiting for an owner</td></tr>
           <tr><th scope="row">DeathAdder V4 Pro, wired or wireless</th><td data-col="Product id" class="num">0x00BE, 0x00BF</td><td data-col="Polling">HyperPolling: 125 to 8000&nbsp;Hz, pairing on the wireless id</td><td data-col="DPI up to" class="num">45000</td><td data-col="Status">Read-only, waiting for an owner</td></tr>
           <tr><th scope="row">DeathAdder V3, wired 8K</th><td data-col="Product id" class="num">0x00B2</td><td data-col="Polling">HyperPolling: 125 to 8000&nbsp;Hz</td><td data-col="DPI up to" class="num">30000</td><td data-col="Status">Read-only, waiting for an owner</td></tr>
-          <tr><th scope="row">Viper V2 Pro, wired or wireless</th><td data-col="Product id" class="num">0x00A5, 0x00A6</td><td data-col="Polling">classic: 125, 500, 1000&nbsp;Hz</td><td data-col="DPI up to" class="num">30000</td><td data-col="Status">Read-only, waiting for an owner</td></tr>
+          <tr><th scope="row">Viper V2 Pro, bundled receiver</th><td data-col="Product id" class="num">0x00A6</td><td data-col="Polling">classic: 125, 500, 1000&nbsp;Hz</td><td data-col="DPI up to" class="num">30000</td><td data-col="Status" class="ok">Verified by its owner: DPI, polling, idle sleep, low-battery mode and buttons. No Dynamic Sensitivity or rotation, and the wheel cannot be reassigned; Hypershift layer not tested yet</td></tr>
+          <tr><th scope="row">Viper V2 Pro, wired</th><td data-col="Product id" class="num">0x00A5</td><td data-col="Polling">classic: 125, 500, 1000&nbsp;Hz</td><td data-col="DPI up to" class="num">30000</td><td data-col="Status">Read-only, waiting for a probe over the cable</td></tr>
           <tr><th scope="row">Viper V3 HyperSpeed</th><td data-col="Product id" class="num">0x00B8</td><td data-col="Polling">classic: 125, 500, 1000&nbsp;Hz</td><td data-col="DPI up to" class="num">30000</td><td data-col="Status">Read-only, waiting for an owner</td></tr>
           <tr><th scope="row">Viper Mini SE, wired or wireless</th><td data-col="Product id" class="num">0x009E, 0x009F</td><td data-col="Polling">HyperPolling: 125, 500, 1000&nbsp;Hz wired, 125 to 8000&nbsp;Hz wireless, pairing</td><td data-col="DPI up to" class="num">30000</td><td data-col="Status">Read-only, waiting for an owner</td></tr>
           <tr><th scope="row">Viper 8KHz</th><td data-col="Product id" class="num">0x0091</td><td data-col="Polling">HyperPolling: 125, 500 to 8000&nbsp;Hz, addressed as a dongle</td><td data-col="DPI up to" class="num">20000</td><td data-col="Status">Read-only, waiting for an owner</td></tr>
@@ -249,7 +250,7 @@ macro storage         tid 1f 06/8e/0e  <span class="c">no answer (status 05 not 
         <div><dt>Can I go back?</dt><dd>Yes. Reinstall Synapse and it rewrites every setting from its own profile. Or delete the config file and run <code>freenapse apply</code> for the defaults.</dd></div>
         <div><dt>Do I have to uninstall Synapse?</dt><dd>Quit it at least. While it runs in the background it rewrites the settings it thinks it owns within about fifteen seconds, so anything freenapse sets appears not to stick. <a href="/guides/uninstall-razer-synapse-keep-settings/">How to uninstall it and keep the settings</a>.</dd></div>
         <div><dt>Why does a command sometimes get no answer?</dt><dd>The wireless mouse stops answering the dongle after a while idle. Keep moving it while a command runs; the tray app knows this and retries on its own.</dd></div>
-        <div><dt>Is it a Razer Synapse alternative for every Razer mouse?</dt><dd>Not yet. It is verified on the Viper V3 Pro, the Viper V3 Pro SE, the Basilisk V2, the Basilisk V3, the Basilisk V3 Pro and the Pro Click V2 Vertical, being tested on the wired DeathAdder V3 Pro, and read-only on the other mice in the <a href="#h-mice">table above</a> until their owners test them. The <a href="/guides/razer-synapse-alternatives/">guide to Synapse alternatives</a> covers Linux and the other options.</dd></div>
+        <div><dt>Is it a Razer Synapse alternative for every Razer mouse?</dt><dd>Not yet. It is verified on the Viper V3 Pro, the Viper V3 Pro SE, the Viper V2 Pro, the Basilisk V2, the Basilisk V3, the Basilisk V3 Pro and the Pro Click V2 Vertical, being tested on the wired DeathAdder V3 Pro, and read-only on the other mice in the <a href="#h-mice">table above</a> until their owners test them. The <a href="/guides/razer-synapse-alternatives/">guide to Synapse alternatives</a> covers Linux and the other options.</dd></div>
       </dl>
     </div>
   </section>
